@@ -502,6 +502,20 @@ Shows race wins achieved by Formula 1 teams.
 
 ![Team Wins](docs/screenshots/Wins%20By%20Teams.png)
 
+
+## Lakeflow Jobs Orchestration
+
+The Formula 1 pipeline is orchestrated using
+Azure Databricks Lakeflow Jobs.
+
+### Task Dependency Graph
+
+![Lakeflow Architecture](docs/screenshots/lakeflow-job-architecture.png)
+
+### Successful Pipeline Execution
+
+![Lakeflow Success](docs/screenshots/lakeflow-job-success.png)
+
 ---
 
 ## 6. Driver Performance Distribution
