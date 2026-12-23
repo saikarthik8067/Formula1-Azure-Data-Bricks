@@ -155,6 +155,29 @@ Never commit Azure secrets, GitHub tokens, service principal client secrets, con
 
 The repository versions notebooks, but does not automatically reproduce Azure resources, Unity Catalog permissions, Delta data, SQL Warehouses, dashboards, or Lakeflow Job definitions. For reproducible deployment, consider Databricks Declarative Automation Bundles or infrastructure-as-code after exporting and validating the current configuration.
 
+## Formula 1 Analytics Dashboards
+
+The dashboards were developed using Gold-layer Delta tables
+in Azure Databricks to analyze driver and constructor performance.
+
+### Driver Championship Standings
+![Driver Championship](docs/screenshots/Driver Championship Standings.png)
+
+### Constructor Championship Standings
+![Constructor Championship](docs/screenshots/Constructor Championship Standings.png)
+
+### Total Points Scored by Driver
+![Driver Points](docs/screenshots/Total Points Scored by Driver.png)
+
+### Total Points Scored by Team
+![Team Points](docs/screenshots/Total Points Scored by Team.png)
+
+### Wins by Teams
+![Team Wins](docs/screenshots/Wins By Teams.png)
+
+### Driver Performance Distribution
+![Driver Performance](docs/screenshots/pie chart-drivers.png)
+
 ## Author
 
 Emani Sai Karthik | Formula 1 Azure Data Engineering learning project
